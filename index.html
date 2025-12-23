@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Winlandia.io - Independent Finnish iGaming news, analysis, and guides">
+  <title>Winlandia.io - Finnish iGaming News & Analysis</title>
+
+  <!-- Preconnect to font providers -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Premium Editorial Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/hero-fullscreen.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+
+  <!-- Theme Toggle Script (inline to prevent flash) -->
+  <script>
+    const storedTheme = localStorage.getItem('winlandia-theme') || 'light';
+    document.documentElement.setAttribute('data-theme', storedTheme);
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body class="has-hero-fullscreen">
+
+  <!-- ============================================
+       SITE HEADER
+       ============================================ -->
+  <header class="site-header">
+    <div class="container container-full">
+      <div class="site-header__inner">
+        <!-- Logo -->
+        <div class="site-logo-wrapper">
+          <a href="/" class="site-logo">Winlandia</a>
+          <div class="site-tagline">Finnish iGaming Intelligence</div>
+        </div>
+
+        <!-- Main Navigation -->
+        <nav class="main-nav" aria-label="Main Navigation">
+          <a href="/news" class="main-nav__link">News</a>
+          <a href="/analysis" class="main-nav__link">Analysis</a>
+          <a href="/guides" class="main-nav__link">Guides</a>
+          <a href="/legislation" class="main-nav__link">Legislation</a>
+          <a href="/technology" class="main-nav__link">Technology</a>
+          <a href="/opinion" class="main-nav__link">Opinion</a>
+        </nav>
+
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" aria-label="Toggle Dark Mode" role="switch" tabindex="0">
+          <div class="theme-toggle__slider">
+            <span class="theme-toggle__icon theme-toggle__icon--light">☀️</span>
+            <span class="theme-toggle__icon theme-toggle__icon--dark">🌙</span>
+          </div>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================
+       FULLSCREEN HERO SECTION
+       ============================================ -->
+  <section class="hero-fullscreen">
+    <!-- Background Video (fallback to image if video not available) -->
+    <div class="hero-fullscreen__media">
+      <!--
+        VIDEO: Download from Pexels with these search terms:
+        - "casino chips close up"
+        - "poker table aerial"
+        - "dice rolling slow motion"
+        - "roulette wheel spinning"
+        - "gaming cards shuffle"
+        - "abstract technology background"
+
+        For iGaming editorial site, recommended searches:
+        - "helsinki skyline aerial"
+        - "finland parliament building"
+        - "modern office working"
+        - "data visualization abstract"
+      -->
+      <video
+        class="hero-fullscreen__video"
+        autoplay
+        muted
+        loop
+        playsinline
+        poster="assets/hero-poster.jpg">
+        <!-- Add your video source here -->
+         <source src="assets/hero-video.mp4" type="video/mp4">  
+      </video>
+
+      
+    </div>
+
+    <!-- Overlay for text readability -->
+    <div class="hero-fullscreen__overlay"></div>
+
+    <!-- Centered Content -->
+    <div class="hero-fullscreen__content">
+      <p class="hero-fullscreen__kicker">Independent Editorial</p>
+      <h1 class="hero-fullscreen__title">Winlandia</h1>
+      <p class="hero-fullscreen__description">
+        Finnish iGaming Intelligence & Market Analysis
+      </p>
+      <div class="hero-fullscreen__cta">
+        <a href="#latest" class="hero-fullscreen__button">Latest News</a>
+        <a href="/analysis" class="hero-fullscreen__button hero-fullscreen__button--outline">Read Analysis</a>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="hero-fullscreen__scroll">Scroll to explore</div>
+  </section>
+
+  <!-- ============================================
+       FEATURED ARTICLE
+       ============================================ -->
+  <section style="padding: var(--space-16) 0;">
+    <div class="container container-full">
+      <div class="article-card article-card--featured">
+        <div class="article-card__image-wrapper">
+          <img src="assets/placeholder-featured.jpg" alt="Featured article" class="article-card__image">
+        </div>
+        <div class="article-card__content">
+          <div class="article-card__meta">
+            <a href="/category/analysis" class="category-badge category-badge--accent">Analysis</a>
+            <span class="article-card__date">Dec 23, 2025</span>
+            <span class="article-card__reading-time">8 min read</span>
+          </div>
+          <h2 class="article-card__title">
+            <a href="/article/finnish-igaming-market-2025">
+              Finland's iGaming Market Reaches Historic Turning Point as New Regulation Takes Effect
+            </a>
+          </h2>
+          <p class="article-card__excerpt">
+            The Finnish online gaming market entered a new era this month as comprehensive regulatory reforms
+            came into force, fundamentally reshaping the competitive landscape and marking the end of Veikkaus's
+            monopoly position. Our analysis explores what this means for operators, players, and the future
+            of regulated gaming in Finland.
+          </p>
+          <div class="article-card__author">By Maria Virtanen</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       LATEST NEWS
+       ============================================ -->
+  <section id="latest" style="padding: var(--space-12) 0; background: var(--color-background-alt);">
+    <div class="container container-full">
+      <div class="section-header">
+        <h2 class="section-title">Latest</h2>
+        <a href="/news" class="section-link">View All News →</a>
+      </div>
+
+      <div class="article-grid article-grid--3-col">
+        <!-- Article 1 -->
+        <article class="article-card">
+          <div class="article-card__image-wrapper">
+            <img src="assets/placeholder-1.jpg" alt="Article thumbnail" class="article-card__image">
+          </div>
+          <div class="article-card__content">
+            <div class="article-card__meta">
+              <a href="/category/news" class="category-badge">News</a>
+              <span class="article-card__date">Dec 22, 2025</span>
+            </div>
+            <h3 class="article-card__title">
+              <a href="/article/veikkaus-q4-report">
+                Veikkaus Reports 15% Decline in Q4 Revenue Amid Market Liberalization
+              </a>
+            </h3>
+            <p class="article-card__excerpt">
+              State-owned operator faces increased competition as international platforms enter the Finnish market.
+            </p>
+            <div class="article-card__author">By Jukka Mäkinen</div>
+          </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="article-card">
+          <div class="article-card__image-wrapper">
+            <img src="assets/placeholder-2.jpg" alt="Article thumbnail" class="article-card__image">
+          </div>
+          <div class="article-card__content">
+            <div class="article-card__meta">
+              <a href="/category/legislation" class="category-badge">Legislation</a>
+              <span class="article-card__date">Dec 21, 2025</span>
+            </div>
+            <h3 class="article-card__title">
+              <a href="/article/parliament-responsible-gaming">
+                Parliament Approves Stricter Responsible Gaming Measures
+              </a>
+            </h3>
+            <p class="article-card__excerpt">
+              New legislation mandates enhanced player protection tools across all licensed operators.
+            </p>
+            <div class="article-card__author">By Anna Korhonen</div>
+          </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="article-card">
+          <div class="article-card__image-wrapper">
+            <img src="assets/placeholder-3.jpg" alt="Article thumbnail" class="article-card__image">
+          </div>
+          <div class="article-card__content">
+            <div class="article-card__meta">
+              <a href="/category/technology" class="category-badge">Technology</a>
+              <span class="article-card__date">Dec 20, 2025</span>
+            </div>
+            <h3 class="article-card__title">
+              <a href="/article/ai-gambling-detection">
+                AI-Powered Problem Gambling Detection Systems Gain Traction
+              </a>
+            </h3>
+            <p class="article-card__excerpt">
+              Finnish operators pioneer machine learning approaches to identify at-risk player behavior.
+            </p>
+            <div class="article-card__author">By Mikko Saarinen</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       IN-DEPTH ANALYSIS
+       ============================================ -->
+  <section style="padding: var(--space-16) 0;">
+    <div class="container container-full">
+      <div class="section-header">
+        <h2 class="section-title">Analysis</h2>
+        <a href="/analysis" class="section-link">View All Analysis →</a>
+      </div>
+
+      <div class="article-grid article-grid--2-col">
+        <!-- Analysis 1 -->
+        <article class="article-card">
+          <div class="article-card__image-wrapper">
+            <img src="assets/placeholder-4.jpg" alt="Article thumbnail" class="article-card__image">
+          </div>
+          <div class="article-card__content">
+            <div class="article-card__meta">
+              <a href="/category/analysis" class="category-badge category-badge--accent">Analysis</a>
+              <span class="article-card__date">Dec 19, 2025</span>
+              <span class="article-card__reading-time">12 min read</span>
+            </div>
+            <h3 class="article-card__title">
+              <a href="/article/nordic-comparison">
+                How Finland's Regulatory Approach Compares to Other Nordic Markets
+              </a>
+            </h3>
+            <p class="article-card__excerpt">
+              A comprehensive examination of licensing frameworks, taxation policies, and player protection
+              measures across Sweden, Norway, Denmark, and Finland reveals distinct philosophical approaches
+              to gaming regulation.
+            </p>
+            <div class="article-card__author">By Maria Virtanen</div>
+          </div>
+        </article>
+
+        <!-- Analysis 2 -->
+        <article class="article-card">
+          <div class="article-card__image-wrapper">
+            <img src="assets/placeholder-5.jpg" alt="Article thumbnail" class="article-card__image">
+          </div>
+          <div class="article-card__content">
+            <div class="article-card__meta">
+              <a href="/category/analysis" class="category-badge category-badge--accent">Analysis</a>
+              <span class="article-card__date">Dec 17, 2025</span>
+              <span class="article-card__reading-time">10 min read</span>
+            </div>
+            <h3 class="article-card__title">
+              <a href="/article/channelization-rates">
+                The Channelization Challenge: Will New Licenses Capture Offshore Players?
+              </a>
+            </h3>
+            <p class="article-card__excerpt">
+              Early data suggests licensed operators face significant hurdles in converting players from
+              established international platforms, raising questions about regulatory effectiveness.
+            </p>
+            <div class="article-card__author">By Jukka Mäkinen</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       GUIDES SECTION
+       ============================================ -->
+  <section style="padding: var(--space-16) 0; background: var(--color-background-alt);">
+    <div class="container container-full">
+      <div class="section-header">
+        <h2 class="section-title">Guides</h2>
+        <a href="/guides" class="section-link">View All Guides →</a>
+      </div>
+
+      <div class="article-grid article-grid--3-col">
+        <!-- Guide 1 -->
+        <article class="article-card">
+          <div class="article-card__content">
+            <div class="article-card__meta">
+              <a href="/category/guides" class="category-badge">Guide</a>
+              <span class="article-card__reading-time">5 min read</span>
+            </div>
+            <h3 class="article-card__title">
+              <a href="/guide/licensing-process">
+                Understanding the Finnish iGaming Licensing Process
+              </a>
+            </h3>
+            <p class="article-card__excerpt">
+              A step-by-step breakdown of requirements, timelines, and costs for operators seeking
+              to enter the Finnish market.
+            </p>
+          </div>
+        </article>
+
+        <!-- Guide 2 -->
+        <article class="article-card">
+          <div class="article-card__content">
+            <div class="article-card__meta">
+              <a href="/category/guides" class="category-badge">Guide</a>
+              <span class="article-card__reading-time">7 min read</span>
+            </div>
+            <h3 class="article-card__title">
+              <a href="/guide/responsible-gaming-tools">
+                Responsible Gaming Tools: What Players Need to Know
+              </a>
+            </h3>
+            <p class="article-card__excerpt">
+              Comprehensive overview of deposit limits, self-exclusion programs, and other player
+              protection mechanisms.
+            </p>
+          </div>
+        </article>
+
+        <!-- Guide 3 -->
+        <article class="article-card">
+          <div class="article-card__content">
+            <div class="article-card__meta">
+              <a href="/category/guides" class="category-badge">Guide</a>
+              <span class="article-card__reading-time">4 min read</span>
+            </div>
+            <h3 class="article-card__title">
+              <a href="/guide/tax-obligations">
+                Gaming Tax Obligations for Finnish Players
+              </a>
+            </h3>
+            <p class="article-card__excerpt">
+              What you need to know about reporting winnings and understanding your tax responsibilities.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       NEWSLETTER SIGNUP
+       ============================================ -->
+  <section class="newsletter-signup">
+    <div class="container container-medium">
+      <h2 class="newsletter-signup__title">Stay Informed</h2>
+      <p class="newsletter-signup__description">
+        Get the latest Finnish iGaming news, analysis, and regulatory updates delivered to your inbox weekly.
+      </p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" class="newsletter-form__input" required>
+        <button type="submit" class="newsletter-form__button">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SITE FOOTER
+       ============================================ -->
+  <footer class="site-footer">
+    <div class="container container-full">
+      <div class="footer-grid">
+        <!-- About Column -->
+        <div class="footer-column">
+          <h3 class="footer-column__title">About</h3>
+          <ul class="footer-nav">
+            <li class="footer-nav__item"><a href="/about" class="footer-nav__link">About Winlandia</a></li>
+            <li class="footer-nav__item"><a href="/team" class="footer-nav__link">Our Team</a></li>
+            <li class="footer-nav__item"><a href="/ethics" class="footer-nav__link">Editorial Ethics</a></li>
+            <li class="footer-nav__item"><a href="/contact" class="footer-nav__link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Content Column -->
+        <div class="footer-column">
+          <h3 class="footer-column__title">Content</h3>
+          <ul class="footer-nav">
+            <li class="footer-nav__item"><a href="/news" class="footer-nav__link">News</a></li>
+            <li class="footer-nav__item"><a href="/analysis" class="footer-nav__link">Analysis</a></li>
+            <li class="footer-nav__item"><a href="/guides" class="footer-nav__link">Guides</a></li>
+            <li class="footer-nav__item"><a href="/opinion" class="footer-nav__link">Opinion</a></li>
+          </ul>
+        </div>
+
+        <!-- Topics Column -->
+        <div class="footer-column">
+          <h3 class="footer-column__title">Topics</h3>
+          <ul class="footer-nav">
+            <li class="footer-nav__item"><a href="/legislation" class="footer-nav__link">Legislation</a></li>
+            <li class="footer-nav__item"><a href="/technology" class="footer-nav__link">Technology</a></li>
+            <li class="footer-nav__item"><a href="/responsible-gaming" class="footer-nav__link">Responsible Gaming</a></li>
+            <li class="footer-nav__item"><a href="/market-data" class="footer-nav__link">Market Data</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal Column -->
+        <div class="footer-column">
+          <h3 class="footer-column__title">Legal</h3>
+          <ul class="footer-nav">
+            <li class="footer-nav__item"><a href="/privacy" class="footer-nav__link">Privacy Policy</a></li>
+            <li class="footer-nav__item"><a href="/terms" class="footer-nav__link">Terms of Use</a></li>
+            <li class="footer-nav__item"><a href="/cookies" class="footer-nav__link">Cookie Policy</a></li>
+            <li class="footer-nav__item"><a href="/rss" class="footer-nav__link">RSS Feed</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-bottom__text">
+          © 2025 Winlandia.io - Independent Finnish iGaming Intelligence. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Theme Toggle Script -->
+  <script src="js/theme-toggle.js"></script>
+
+  <!-- Simple JavaScript for mobile menu -->
+  <script>
+    document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
+      const nav = document.querySelector('.main-nav');
+      nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+      if (window.innerWidth < 768) {
+        nav.style.position = 'absolute';
+        nav.style.top = '100%';
+        nav.style.left = '0';
+        nav.style.right = '0';
+        nav.style.flexDirection = 'column';
+        nav.style.background = 'white';
+        nav.style.padding = '1rem';
+        nav.style.borderBottom = '1px solid var(--color-border)';
+      }
+    });
+
+    // Header scroll effect for hero pages
+    if (document.body.classList.contains('has-hero-fullscreen')) {
+      window.addEventListener('scroll', function() {
+        const header = document.querySelector('.site-header');
+        if (window.scrollY > 100) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

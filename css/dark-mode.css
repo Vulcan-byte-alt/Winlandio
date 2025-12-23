@@ -1,0 +1,267 @@
+/* ============================================
+   WINLANDIA.IO - DARK MODE
+   Premium Dark Theme
+   ============================================ */
+
+/* Dark mode color overrides */
+[data-theme="dark"] {
+  /* Background Colors */
+  --color-background: #0f0f0f;
+  --color-background-alt: #1a1a1a;
+
+  /* Text Colors */
+  --color-text-primary: #f5f5f5;
+  --color-text-secondary: #cccccc;
+  --color-text-tertiary: #999999;
+
+  /* Border Colors */
+  --color-border: #2d2d2d;
+  --color-border-dark: #404040;
+
+  /* Gray Scale (inverted) */
+  --color-gray-900: #f5f5f5;
+  --color-gray-800: #e5e5e5;
+  --color-gray-700: #cccccc;
+  --color-gray-600: #999999;
+  --color-gray-500: #666666;
+  --color-gray-400: #404040;
+  --color-gray-300: #2d2d2d;
+  --color-gray-200: #1a1a1a;
+  --color-gray-100: #0f0f0f;
+
+  /* Accent (slightly brighter in dark mode) */
+  --color-accent: #4a7fc7;
+  --color-accent-light: #6b9bd8;
+  --color-accent-dark: #2d4a7c;
+}
+
+/* Smooth transition when switching themes */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Fix heading colors in dark mode */
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4,
+[data-theme="dark"] h5,
+[data-theme="dark"] h6,
+[data-theme="dark"] .section-title,
+[data-theme="dark"] .article-card__title a,
+[data-theme="dark"] .site-logo {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .article-card__title a:hover {
+  color: var(--color-accent);
+}
+
+/* Dark mode specific adjustments */
+[data-theme="dark"] .site-header {
+  background: rgba(15, 15, 15, 0.7);
+  border-bottom-color: rgba(45, 45, 45, 0.3);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Transparent header on hero in dark mode */
+[data-theme="dark"] body.has-hero-fullscreen .site-header {
+  background: transparent;
+  border-bottom-color: transparent;
+  box-shadow: none;
+}
+
+/* Solid background after scrolling in dark mode */
+[data-theme="dark"] body.has-hero-fullscreen .site-header.scrolled {
+  background: rgba(15, 15, 15, 0.7);
+  border-bottom-color: rgba(45, 45, 45, 0.3);
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] .article-card__image-wrapper {
+  background: var(--color-gray-200);
+}
+
+[data-theme="dark"] .pull-quote {
+  background: var(--color-gray-200);
+  border-left-color: var(--color-white);
+}
+
+[data-theme="dark"] .key-takeaway {
+  background: var(--color-gray-200);
+  border-left-color: var(--color-accent);
+}
+
+[data-theme="dark"] .newsletter-signup {
+  background: var(--color-black);
+}
+
+[data-theme="dark"] .newsletter-form__input {
+  background: var(--color-gray-200);
+  border-color: var(--color-gray-300);
+  color: var(--color-white);
+}
+
+[data-theme="dark"] .newsletter-form__button {
+  background: var(--color-accent);
+  color: var(--color-white);
+}
+
+[data-theme="dark"] .newsletter-form__button:hover {
+  background: var(--color-accent-light);
+}
+
+[data-theme="dark"] .site-footer {
+  background: var(--color-black);
+}
+
+[data-theme="dark"] .category-badge {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+[data-theme="dark"] .category-badge:hover {
+  background: #ffffff;
+  color: #0f0f0f;
+}
+
+[data-theme="dark"] .author-byline__name,
+[data-theme="dark"] strong,
+[data-theme="dark"] .footer-column__title {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .category-badge--accent {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+[data-theme="dark"] .category-badge--accent:hover {
+  background: var(--color-accent);
+  color: var(--color-white);
+}
+
+[data-theme="dark"] .tag {
+  background: var(--color-gray-200);
+  color: var(--color-text-secondary);
+}
+
+[data-theme="dark"] .tag:hover {
+  background: var(--color-white);
+  color: var(--color-black);
+}
+
+[data-theme="dark"] .pagination__link {
+  background: transparent;
+  border-color: var(--color-border);
+  color: var(--color-text-secondary);
+}
+
+[data-theme="dark"] .pagination__link:hover,
+[data-theme="dark"] .pagination__link.active {
+  background: #ffffff;
+  color: #0f0f0f;
+  border-color: #ffffff;
+}
+
+[data-theme="dark"] .main-nav__link:hover,
+[data-theme="dark"] .main-nav__link.active {
+  color: #ffffff;
+  border-bottom-color: #ffffff;
+}
+
+[data-theme="dark"] .article-content code {
+  background: var(--color-gray-200);
+}
+
+[data-theme="dark"] .article-content pre {
+  background: var(--color-black);
+  border: 1px solid var(--color-border);
+}
+
+[data-theme="dark"] .share-button {
+  background: transparent;
+  border-color: var(--color-border);
+  color: var(--color-text-secondary);
+}
+
+[data-theme="dark"] .share-button:hover {
+  background: #ffffff;
+  color: #0f0f0f;
+  border-color: #ffffff;
+}
+
+[data-theme="dark"] .pull-quote__text {
+  color: #ffffff;
+}
+
+/* ============================================
+   THEME TOGGLE BUTTON
+   ============================================ */
+
+.theme-toggle {
+  position: relative;
+  width: 60px;
+  height: 30px;
+  background: var(--color-gray-200);
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  padding: 0 4px;
+}
+
+.theme-toggle:hover {
+  background: var(--color-gray-300);
+}
+
+.theme-toggle__slider {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  background: var(--color-black);
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="dark"] .theme-toggle__slider {
+  transform: translateX(30px);
+  background: var(--color-white);
+}
+
+.theme-toggle__icon {
+  user-select: none;
+}
+
+/* Light mode icon (sun) */
+.theme-toggle__icon--light {
+  display: block;
+}
+
+[data-theme="dark"] .theme-toggle__icon--light {
+  display: none;
+}
+
+/* Dark mode icon (moon) */
+.theme-toggle__icon--dark {
+  display: none;
+}
+
+[data-theme="dark"] .theme-toggle__icon--dark {
+  display: block;
+}
+
+/* Accessibility */
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
